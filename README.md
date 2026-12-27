@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vaishnavi</h1>
-<h3 align="center">Aspiring Data Engineer | Software Engineer | Passionate about building data pipelines & scalable systems</h3>
+<h3 align="center">Data Engineer | Software Engineer | Passionate about building data pipelines & scalable systems</h3>
 
 ---
 
