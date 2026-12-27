@@ -1,12 +1,14 @@
 <h1 align="center">Hi 👋, I'm Vaishnavi</h1>
-<h3 align="center">Data Engineer | Software Engineer | Passionate about building data pipelines & scalable systems</h3>
+<h3 align="center">Data Engineer | MSc Artificial Intelligence @ University of Bristol</h3>
 
 ---
 
-- 🔭 I’m currently working on: **Data engineering projects and transitioning into the field**
-- 🌱 I’m learning: **Cloud Data Engineering, Apache Spark, Airflow, BigQuery**
-- 💬 Ask me about: **Python, SQL, Data Pipelines, Git, JAVA**
-- 📫 How to reach me: **vaishnavideshmukh1600@gmail.com**
+- 🎓 I'm currently pursuing an MSc in **Artificial Intelligence** at the **University of Bristol**  
+- 👩‍💻 I've worked as a **Data Engineer at Accenture**
+- 🌱 I’m learning: **Foundations of AI, Advanced Deep Learning, Large Language Models**
+- 📍 Based in: **Bristol, UK**
+- 💬 Ask me about: **Python, SQL, Data Pipelines, Git, JAVA, Apache Spark, Airflow, BigQuery, AI**
+- 📫 Reach me: **vaishnavideshmukh1600@gmail.com**
 
 ---
 
